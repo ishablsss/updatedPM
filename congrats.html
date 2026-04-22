@@ -1,0 +1,31 @@
+<!DOCTYPE html> 
+<html> 
+  <head> 
+    <title>THE PASSWORD GAME</title> 
+    <meta charset="UTF-8"> 
+    <meta name="author" content="MAMAMOBLUE"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style.css"> 
+  </head> 
+  <body class="congratsbg" onload="loadLeaderboard()"> 
+      <form action="#"> 
+        <div class="header"> 
+          <img src="https://i.pinimg.com/736x/f4/01/c5/f401c5e6ca8432b3e6623c30074c18f1.jpg"> 
+        </div> 
+
+        <div class="Congratulations"> 
+          <h1>CONGRATULATIONS</h1> 
+          <h2>Your password is valid</h2> 
+        </div> 
+
+        <h2>Leaderboard</h2>
+        <ul id="leaderboard" style="text-align:center; color:white;"></ul>
+
+        <label>Would you like to play again(yes/no)?</label> 
+        <input type="text" id="play-again"> 
+        <button type="button" onclick="playAgain()">Submit</button> 
+
+      </form> 
+    <script src="script.js"></script> 
+  </body> 
+</html>

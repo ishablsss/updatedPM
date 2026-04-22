@@ -1,0 +1,38 @@
+<!DOCTYPE html> 
+<html> 
+  <head> 
+    <title>THE PASSWORD GAME</title> 
+    <meta charset="UTF-8"> <meta name="author" content="MAMAMOBLUE"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style.css"> 
+  </head> 
+  <body class="homebg"> 
+    <div class="start"> 
+      <div class="navitem navactive"> 
+        <h1>THE PASSWORD GAME</h1> 
+        <div class="main-box"> 
+          <div class="tutorial-box"> 
+            <h3>TUTORIAL</h3> 
+            <p> ● You must make a password based on the rules given by the game. 
+              <br> ● You may pick a level based on how strong you want your password to be. 
+              <br> ● If you want to play again under the same username, you can't use the same password. </p> 
+          </div> 
+          <div class="info-box"> 
+            <h3>WHAT IS THIS GAME?!</h3> 
+            <p> THE PASSWORD GAME turns a simple password into total chaos. It starts easy… then suddenly throws crazy rules at you... numbers, symbols, uppercase letters, and more. Just when you think you're done, another rule appears and ruins everything! It’s frustrating, funny, and super addictive. Can you survive the madness and create the ultimate password? </p> 
+          </div> 
+        </div> 
+        <form name="player-form"> 
+          <label for="username">Username:</label> 
+          <input type="text" name="username" id="username" required pattern="[a-zA-Z0-9_-]+"> 
+          <button type="reset" onclick="clearUsername()">Clear Username</button> 
+        </form> 
+        <h5>press start to play</h5> 
+        <a href="home.html"> 
+          <button type="button" style="background-color: green; height: 30px; width: 100px;" onclick="saveUsername()">START</button> 
+        </a> 
+      </div> 
+    </div> 
+    <script src="script.js"></script> 
+  </body> 
+</html>
